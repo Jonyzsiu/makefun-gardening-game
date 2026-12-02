@@ -1,7 +1,8 @@
 # Sunpatch Garden
 
-[![owner](https://img.shields.io/badge/owner-Jonyzsiu-blue)](https://github.com/Jonyzsiu)
-[![repo](https://img.shields.io/badge/repo-makefun-gardening-game-green)](https://github.com/Jonyzsiu/makefun-gardening-game)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Jonyzsiu/makefun-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Jonyzsiu/makefun-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete gardening game that runs in a desktop browser from plain static
 files — no build step, no network requests, no libraries.
